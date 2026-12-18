@@ -1,0 +1,16 @@
+[package]
+name = "capsule-benchmark"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+capsule-app = { version = "0.1.0", path = "../capsule-app" }
+capsule-contract = { version = "0.1.0", path = "../capsule-contract" }
+capsule-format = { version = "0.1.0", path = "../capsule-format" }
+capsule-detect = { version = "0.1.0", path = "../capsule-detect" }
+capsule-export = { version = "0.1.0", path = "../capsule-export" }
+capsule-fingerprint = { version = "0.1.0", path = "../capsule-fingerprint" }
+serde.workspace = true
+serde_json.workspace = true

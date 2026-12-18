@@ -1,0 +1,97 @@
+{
+  "schema": "support-capsule/contexts-v2",
+  "qualifying_count": 10,
+  "map": "intake -> format-classification -> segmentation-admission -> sensitive-data-detection -> entity-registry -> transformation-policy; event-semantics -> causal-braid; transformation-policy + causal-braid -> evidence-receipts -> export-transport",
+  "contexts": [
+    {
+      "id": 1,
+      "name": "intake",
+      "aggregate": "AcceptedInput",
+      "domain_event": "IntakeEvent",
+      "port": "TextInputPort",
+      "adapter": "LocalIntake",
+      "invariant_proof": "capsule_ingest::tests::rejects_binary_without_losing_prior_state"
+    },
+    {
+      "id": 2,
+      "name": "format-classification",
+      "aggregate": "EventBatch",
+      "domain_event": "FormatEvent",
+      "port": "FormatProbePort",
+      "adapter": "LocalFormatProbe",
+      "invariant_proof": "capsule_format::tests::rejects_malformed_json"
+    },
+    {
+      "id": 3,
+      "name": "segmentation-admission",
+      "aggregate": "ChunkSession",
+      "domain_event": "SegmentationEvent",
+      "port": "FastPiiPort",
+      "adapter": "LocalFastPii",
+      "invariant_proof": "capsule_chunk::tests::overlap_recovers_boundary_context"
+    },
+    {
+      "id": 4,
+      "name": "sensitive-data-detection",
+      "aggregate": "FindingSet",
+      "domain_event": "DetectionEvent",
+      "port": "SdsDetectorPort",
+      "adapter": "LocalSdsDetector",
+      "invariant_proof": "capsule_detect::tests::secondary_validator_rejects_impossible_ipv4"
+    },
+    {
+      "id": 5,
+      "name": "entity-registry",
+      "aggregate": "EntityRegistry",
+      "domain_event": "RegistryEvent",
+      "port": "EntityRegistryPort",
+      "adapter": "LocalEntityRegistry",
+      "invariant_proof": "capsule_classify::tests::merges_repeated_identity"
+    },
+    {
+      "id": 6,
+      "name": "transformation-policy",
+      "aggregate": "TransformPlan",
+      "domain_event": "TransformEvent",
+      "port": "PolicyPort",
+      "adapter": "LocalPolicy",
+      "invariant_proof": "capsule_policy::tests::low_confidence_abstains"
+    },
+    {
+      "id": 7,
+      "name": "event-semantics",
+      "aggregate": "EventSemantics",
+      "domain_event": "SemanticsEvent",
+      "port": "EcsPort",
+      "adapter": "LocalEcs",
+      "invariant_proof": "capsule_timeline::tests::preserves_arrival_not_untrusted_timestamp"
+    },
+    {
+      "id": 8,
+      "name": "causal-braid",
+      "aggregate": "BraidAggregate",
+      "domain_event": "BraidEvent",
+      "port": "RashTimelinePort",
+      "adapter": "LocalRashTimeline",
+      "invariant_proof": "capsule_braid::tests::one_lane_per_identity"
+    },
+    {
+      "id": 9,
+      "name": "evidence-receipts",
+      "aggregate": "ReceiptAggregate",
+      "domain_event": "ReceiptEvent",
+      "port": "ReceiptPort",
+      "adapter": "LocalReceiptVerifier",
+      "invariant_proof": "capsule_replay::tests::replay_rejects_changed_public_payload"
+    },
+    {
+      "id": 10,
+      "name": "export-transport",
+      "aggregate": "ExportAggregate",
+      "domain_event": "ExportEvent",
+      "port": "ExportPort",
+      "adapter": "LocalExporter",
+      "invariant_proof": "capsule_app::tests::full_pipeline_is_deterministic_and_private"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/capsule-contract",
+  "crates/capsule-ingest",
+  "crates/capsule-format",
+  "crates/capsule-chunk",
+  "crates/capsule-detect",
+  "crates/capsule-classify",
+  "crates/capsule-policy",
+  "crates/capsule-pseudonym",
+  "crates/capsule-transform",
+  "crates/capsule-timeline",
+  "crates/capsule-braid",
+  "crates/capsule-ecs",
+  "crates/capsule-fingerprint",
+  "crates/capsule-qudag",
+  "crates/capsule-artifact",
+  "crates/capsule-qr",
+  "crates/capsule-vault",
+  "crates/capsule-replay",
+  "crates/capsule-export",
+  "crates/capsule-quality",
+  "crates/capsule-evidence",
+  "crates/capsule-benchmark",
+  "crates/capsule-app",
+  "crates/capsule-wasm",
+]
+default-members = ["crates/capsule-app"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Nicholas Ruest"]
+repository = "https://github.com/nicholas-ruest/support-capsule"
+
+[workspace.dependencies]
+serde = { version = "1.0.217", features = ["derive"] }
+serde_json = "1.0.138"
+regex = "1.11.1"
+sha2 = "0.10.8"
+thiserror = "2.0.11"
+wasm-bindgen = "0.2.100"
+console_error_panic_hook = "0.1.7"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

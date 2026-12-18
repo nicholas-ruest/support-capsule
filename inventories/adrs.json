@@ -1,0 +1,181 @@
+{
+  "schema": "support-capsule/adrs-v2",
+  "qualifying_count": 25,
+  "adrs": [
+    {
+      "id": "ADR-001",
+      "title": "Local-only browser execution",
+      "path": "docs/adrs/ADR-001.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-002",
+      "title": "Bound input before parsing",
+      "path": "docs/adrs/ADR-002.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-003",
+      "title": "Three explicit input formats",
+      "path": "docs/adrs/ADR-003.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-004",
+      "title": "Arrival order is normative",
+      "path": "docs/adrs/ADR-004.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-005",
+      "title": "Overlapping UTF-8 windows",
+      "path": "docs/adrs/ADR-005.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-006",
+      "title": "Constrained entity classes",
+      "path": "docs/adrs/ADR-006.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-007",
+      "title": "Stable salt-scoped pseudonyms",
+      "path": "docs/adrs/ADR-007.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-008",
+      "title": "Non-reversible default export",
+      "path": "docs/adrs/ADR-008.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-009",
+      "title": "Replace from descending offsets",
+      "path": "docs/adrs/ADR-009.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-010",
+      "title": "Low confidence abstains",
+      "path": "docs/adrs/ADR-010.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-011",
+      "title": "ECS is an anti-corruption layer",
+      "path": "docs/adrs/ADR-011.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-012",
+      "title": "Causal braid uses stable lanes",
+      "path": "docs/adrs/ADR-012.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-013",
+      "title": "Rash integration is bounded",
+      "path": "docs/adrs/ADR-013.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-014",
+      "title": "QuDAG receipt is parent ordered",
+      "path": "docs/adrs/ADR-014.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-015",
+      "title": "rvQR supplies bounded framing",
+      "path": "docs/adrs/ADR-015.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-016",
+      "title": "Last accepted state survives failure",
+      "path": "docs/adrs/ADR-016.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-017",
+      "title": "Thin TypeScript boundary",
+      "path": "docs/adrs/ADR-017.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-018",
+      "title": "Synthetic benchmark is explicitly bounded",
+      "path": "docs/adrs/ADR-018.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-019",
+      "title": "Regex baseline is deliberately reproducible",
+      "path": "docs/adrs/ADR-019.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-020",
+      "title": "MIT first-party license",
+      "path": "docs/adrs/ADR-020.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-021",
+      "title": "Twenty-three production crates",
+      "path": "docs/adrs/ADR-021.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-022",
+      "title": "Ten bounded contexts",
+      "path": "docs/adrs/ADR-022.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-023",
+      "title": "No handwritten runtime JavaScript",
+      "path": "docs/adrs/ADR-023.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-024",
+      "title": "Exact replay before export",
+      "path": "docs/adrs/ADR-024.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    },
+    {
+      "id": "ADR-025",
+      "title": "Evidence-bound novelty claim",
+      "path": "docs/adrs/ADR-025.md",
+      "status": "Accepted",
+      "validated_by": "./scripts/validate.sh plus the ADR-specific acceptance criterion"
+    }
+  ]
+}

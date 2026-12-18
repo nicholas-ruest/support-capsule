@@ -1,0 +1,29 @@
+[package]
+name = "capsule-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+capsule-contract = { version = "0.1.0", path = "../capsule-contract" }
+capsule-ingest = { version = "0.1.0", path = "../capsule-ingest" }
+capsule-format = { version = "0.1.0", path = "../capsule-format" }
+capsule-detect = { version = "0.1.0", path = "../capsule-detect" }
+capsule-classify = { version = "0.1.0", path = "../capsule-classify" }
+capsule-policy = { version = "0.1.0", path = "../capsule-policy" }
+capsule-pseudonym = { version = "0.1.0", path = "../capsule-pseudonym" }
+capsule-transform = { version = "0.1.0", path = "../capsule-transform" }
+capsule-timeline = { version = "0.1.0", path = "../capsule-timeline" }
+capsule-braid = { version = "0.1.0", path = "../capsule-braid" }
+capsule-ecs = { version = "0.1.0", path = "../capsule-ecs" }
+capsule-fingerprint = { version = "0.1.0", path = "../capsule-fingerprint" }
+capsule-qudag = { version = "0.1.0", path = "../capsule-qudag" }
+capsule-artifact = { version = "0.1.0", path = "../capsule-artifact" }
+capsule-qr = { version = "0.1.0", path = "../capsule-qr" }
+capsule-vault = { version = "0.1.0", path = "../capsule-vault" }
+capsule-replay = { version = "0.1.0", path = "../capsule-replay" }
+capsule-quality = { version = "0.1.0", path = "../capsule-quality" }
+capsule-evidence = { version = "0.1.0", path = "../capsule-evidence" }
+thiserror.workspace = true
+capsule-export = { version = "0.1.0", path = "../capsule-export" }

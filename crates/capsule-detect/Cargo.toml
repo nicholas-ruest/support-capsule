@@ -1,0 +1,11 @@
+[package]
+name = "capsule-detect"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+capsule-contract = { version = "0.1.0", path = "../capsule-contract" }
+capsule-chunk = { version = "0.1.0", path = "../capsule-chunk" }
+regex.workspace = true

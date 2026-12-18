@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="tr-title tr-desc">
+  <title id="tr-title">Indexed offline transfer frames</title>
+  <desc id="tr-desc">A manifest becomes numbered digest-bound frames that can arrive out of order and reassemble only when complete.</desc>
+  <rect width="960" height="260" rx="24" fill="#09161b"/>
+  <g font-family="monospace" text-anchor="middle">
+    <rect x="55" y="75" width="180" height="110" rx="16" fill="#10272c" stroke="#63f2c0"/><text x="145" y="124" fill="#63f2c0" font-size="13">MANIFEST</text><text x="145" y="147" fill="#789196" font-size="11">digest: 7ad2…</text>
+    <g transform="translate(330 48)"><rect width="115" height="68" rx="10" fill="#10272c" stroke="#ff8c72"/><text x="57" y="40" fill="#ff8c72" font-size="12">3 / 3</text><animateTransform attributeName="transform" type="translate" values="330 48;330 148;330 48" dur="4s" repeatCount="indefinite"/></g>
+    <g transform="translate(480 98)"><rect width="115" height="68" rx="10" fill="#10272c" stroke="#72b7ff"/><text x="57" y="40" fill="#72b7ff" font-size="12">1 / 3</text><animateTransform attributeName="transform" type="translate" values="480 98;480 48;480 98" dur="4s" repeatCount="indefinite"/></g>
+    <g transform="translate(630 148)"><rect width="115" height="68" rx="10" fill="#10272c" stroke="#f7c85f"/><text x="57" y="40" fill="#f7c85f" font-size="12">2 / 3</text><animateTransform attributeName="transform" type="translate" values="630 148;630 98;630 148" dur="4s" repeatCount="indefinite"/></g>
+    <rect x="790" y="75" width="120" height="110" rx="55" fill="#63f2c014" stroke="#63f2c0"/><text x="850" y="126" fill="#63f2c0" font-size="12">STRICT</text><text x="850" y="146" fill="#d8e8e4" font-size="11">REASSEMBLY</text>
+  </g>
+  <path d="M235 130H330M745 130H790" stroke="#315059" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="1.2s" repeatCount="indefinite"/></path>
+</svg>

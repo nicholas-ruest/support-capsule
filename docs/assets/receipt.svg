@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="rc-title rc-desc">
+  <title id="rc-title">Content DAG receipt verification</title>
+  <desc id="rc-desc">Sanitized text, entity braid, and policy decisions converge into a payload digest and a tamper-evident receipt.</desc>
+  <rect width="960" height="260" rx="24" fill="#09161b"/>
+  <g stroke="#315059" stroke-width="3" fill="none">
+    <path d="M180 65L440 130M180 130H440M180 195L440 130M520 130H775"/>
+    <animate attributeName="stroke" values="#315059;#63f2c0;#315059" dur="3.2s" repeatCount="indefinite"/>
+  </g>
+  <g font-family="monospace" text-anchor="middle">
+    <g fill="#10272c" stroke="#ff8c72"><circle cx="180" cy="65" r="38"/><circle cx="180" cy="130" r="38"/><circle cx="180" cy="195" r="38"/></g>
+    <text x="180" y="69" fill="#d8e8e4" font-size="11">TEXT</text><text x="180" y="134" fill="#d8e8e4" font-size="11">BRAID</text><text x="180" y="199" fill="#d8e8e4" font-size="11">POLICY</text>
+    <rect x="440" y="94" width="80" height="72" rx="14" fill="#10272c" stroke="#63f2c0"/><text x="480" y="125" fill="#63f2c0" font-size="11">PAYLOAD</text><text x="480" y="144" fill="#d8e8e4" font-size="11">DIGEST</text>
+    <rect x="775" y="94" width="120" height="72" rx="14" fill="#f7c85f18" stroke="#f7c85f"><animate attributeName="fill-opacity" values=".2;.65;.2" dur="2.2s" repeatCount="indefinite"/></rect><text x="835" y="125" fill="#f7c85f" font-size="11">VERIFIED</text><text x="835" y="144" fill="#d8e8e4" font-size="11">RECEIPT</text>
+  </g>
+</svg>

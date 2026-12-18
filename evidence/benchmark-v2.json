@@ -1,0 +1,15 @@
+{
+  "calibration_fixtures": 12,
+  "held_out_fixtures": 36,
+  "preregistration_hash": "f00d1651da77aee157cc2c4d1dcb00a459e3945b1cfac6141e9aca74e5e979dc",
+  "held_out_hash": "e4457cc5fc0e72085f0ba04d3bdbbb8f3a97d68b0c92e1e7c37869558585f797",
+  "baseline_recall": 0.8333333333333334,
+  "candidate_recall": 1.0,
+  "candidate_precision": 1.0,
+  "gain_points": 16.666666666666664,
+  "serialized_export_leaks": 0,
+  "repeated_identity_mismatches": 0,
+  "event_edge_mismatches": 0,
+  "manual_review_rate": 0.0,
+  "passed": true
+}

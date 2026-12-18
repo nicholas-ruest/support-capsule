@@ -1,0 +1,171 @@
+{
+  "schema": "support-capsule/crates-v2",
+  "qualifying_count": 23,
+  "benchmark_crate": {
+    "name": "capsule-benchmark",
+    "role": "isolated calibration and held-out evaluation; excluded from production count"
+  },
+  "crates": [
+    {
+      "id": 1,
+      "name": "capsule-contract",
+      "responsibility": "serializable boundary types with raw Finding originals skipped",
+      "proof": "capsule_contract::tests::finding_hides_original_from_json",
+      "executed_at": "capsule-app::process and capsule-replay::payload_digest"
+    },
+    {
+      "id": 2,
+      "name": "capsule-ingest",
+      "responsibility": "bounded UTF-8 and line-count admission aggregate",
+      "proof": "capsule_ingest::tests::{accepts_log,rejects_binary_without_losing_prior_state}",
+      "executed_at": "capsule-app::process via LocalIntake::admit"
+    },
+    {
+      "id": 3,
+      "name": "capsule-format",
+      "responsibility": "fail-closed JSONL/logfmt/plain classification",
+      "proof": "capsule_format::tests::{parses_jsonl,rejects_malformed_json}",
+      "executed_at": "capsule-app::process via LocalFormatProbe::classify"
+    },
+    {
+      "id": 4,
+      "name": "capsule-chunk",
+      "responsibility": "cancellable UTF-8 window admission with overlap",
+      "proof": "capsule_chunk::tests::{preserves_utf8_boundaries,overlap_recovers_boundary_context,cancelled_session_releases_planned_work}",
+      "executed_at": "capsule-detect::scan_with_overlap via LocalFastPii::admit"
+    },
+    {
+      "id": 5,
+      "name": "capsule-detect",
+      "responsibility": "four-class rule engine with secondary validators",
+      "proof": "capsule_detect::tests::{finds_email_and_token,benign_text_has_no_findings,secondary_validator_rejects_impossible_ipv4}",
+      "executed_at": "capsule-app::process via LocalSdsDetector::detect"
+    },
+    {
+      "id": 6,
+      "name": "capsule-classify",
+      "responsibility": "stable repeated-identity occurrence registry",
+      "proof": "capsule_classify::tests::merges_repeated_identity",
+      "executed_at": "capsule-app::process via LocalEntityRegistry::register"
+    },
+    {
+      "id": 7,
+      "name": "capsule-policy",
+      "responsibility": "replace, review, or block eligibility decisions",
+      "proof": "capsule_policy::tests::low_confidence_abstains",
+      "executed_at": "capsule-app::process via LocalPolicy::plan"
+    },
+    {
+      "id": 8,
+      "name": "capsule-pseudonym",
+      "responsibility": "salt-scoped 96-bit pseudonym derivation",
+      "proof": "capsule_pseudonym::tests::stable_within_salt_and_distinct_across_salts",
+      "executed_at": "capsule-app::process before transformation"
+    },
+    {
+      "id": 9,
+      "name": "capsule-transform",
+      "responsibility": "descending-offset replacement without drift",
+      "proof": "capsule_transform::tests::replaces_from_end_without_offset_drift",
+      "executed_at": "capsule-app::process builds sanitized_text"
+    },
+    {
+      "id": 10,
+      "name": "capsule-timeline",
+      "responsibility": "arrival-order invariant independent of timestamps",
+      "proof": "capsule_timeline::tests::preserves_arrival_not_untrusted_timestamp",
+      "executed_at": "capsule-app::process rejects non-monotonic ordinals"
+    },
+    {
+      "id": 11,
+      "name": "capsule-braid",
+      "responsibility": "stable entity lanes and event nodes",
+      "proof": "capsule_braid::tests::one_lane_per_identity",
+      "executed_at": "capsule-app::process via LocalRashTimeline::project"
+    },
+    {
+      "id": 12,
+      "name": "capsule-ecs",
+      "responsibility": "bounded ECS timestamp, level, and message normalization",
+      "proof": "capsule_ecs::tests::maps_level_to_ecs",
+      "executed_at": "capsule-app::process via LocalEcs::normalize_batch"
+    },
+    {
+      "id": 13,
+      "name": "capsule-fingerprint",
+      "responsibility": "SHA-256 domain fingerprints",
+      "proof": "capsule_fingerprint::tests::known_sha256",
+      "executed_at": "capsule-vault, capsule-qudag, capsule-replay, and capsule-qr"
+    },
+    {
+      "id": 14,
+      "name": "capsule-qudag",
+      "responsibility": "parent-ordered content-DAG node chain",
+      "proof": "capsule_qudag::tests::tamper_changes_root",
+      "executed_at": "capsule-app::process chains source, sanitized, and mapping digests"
+    },
+    {
+      "id": 15,
+      "name": "capsule-artifact",
+      "responsibility": "versioned manifest with payload binding",
+      "proof": "capsule_artifact::tests::manifest_is_versioned",
+      "executed_at": "capsule-app::process creates public manifest"
+    },
+    {
+      "id": 16,
+      "name": "capsule-qr",
+      "responsibility": "indexed digest-bound strict frame reassembly",
+      "proof": "capsule_qr::tests::{out_of_order_frames_reassemble_and_duplicates_reject,tamper_rejects}",
+      "executed_at": "capsule-app::{process,verify_capsule}"
+    },
+    {
+      "id": 17,
+      "name": "capsule-vault",
+      "responsibility": "ephemeral mapping commitment without exported originals",
+      "proof": "capsule_vault::tests::digest_changes_with_private_value",
+      "executed_at": "capsule-app::process before raw clusters are dropped"
+    },
+    {
+      "id": 18,
+      "name": "capsule-replay",
+      "responsibility": "canonical public-payload digest and receipt verification",
+      "proof": "capsule_replay::tests::replay_rejects_changed_public_payload",
+      "executed_at": "capsule-app::verify_capsule via LocalReceiptVerifier"
+    },
+    {
+      "id": 19,
+      "name": "capsule-export",
+      "responsibility": "serialized-capsule raw-value guard and JSON export",
+      "proof": "capsule_export::tests::empty_needle_is_ignored",
+      "executed_at": "capsule-app privacy test and WASM export boundary"
+    },
+    {
+      "id": 20,
+      "name": "capsule-quality",
+      "responsibility": "bounded structural-retention measurement",
+      "proof": "capsule_quality::tests::ratio_is_bounded",
+      "executed_at": "capsule-app::process quality field"
+    },
+    {
+      "id": 21,
+      "name": "capsule-evidence",
+      "responsibility": "bounded claim projection from measured capsule state",
+      "proof": "capsule_evidence::tests::emits_four_bounded_claims",
+      "executed_at": "capsule-app::process after verification"
+    },
+    {
+      "id": 22,
+      "name": "capsule-app",
+      "responsibility": "end-to-end aggregate orchestration and fail-closed verification",
+      "proof": "capsule_app::tests::{full_pipeline_is_deterministic_and_private,rejected_input_does_not_create_capsule,no_findings_require_review_and_cannot_look_ready}",
+      "executed_at": "native binary and support-capsule-wasm"
+    },
+    {
+      "id": 23,
+      "name": "support-capsule-wasm",
+      "responsibility": "typed browser boundary for build and verify",
+      "proof": "support_capsule_wasm::tests::native_contract_smoke",
+      "executed_at": "src/main.ts imports sanitize and verify_capsule_json"
+    }
+  ]
+}

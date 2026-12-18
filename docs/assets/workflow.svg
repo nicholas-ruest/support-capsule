@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">Local-only support capsule workflow</title>
+  <desc id="wf-desc">A log moves through four local Rust and WebAssembly stages and exits as a safe capsule.</desc>
+  <rect width="960" height="260" rx="24" fill="#09161b"/>
+  <g font-family="monospace" text-anchor="middle">
+    <g transform="translate(80 75)"><rect width="150" height="110" rx="18" fill="#10272c" stroke="#ff8c72"/><text x="75" y="48" fill="#ff8c72" font-size="13">01 IMPORT</text><text x="75" y="75" fill="#d8e8e4" font-size="16">RAW LOG</text></g>
+    <g transform="translate(295 75)"><rect width="150" height="110" rx="18" fill="#10272c" stroke="#63f2c0"/><text x="75" y="48" fill="#63f2c0" font-size="13">02 DETECT</text><text x="75" y="75" fill="#d8e8e4" font-size="16">RUST/WASM</text></g>
+    <g transform="translate(510 75)"><rect width="150" height="110" rx="18" fill="#10272c" stroke="#72b7ff"/><text x="75" y="48" fill="#72b7ff" font-size="13">03 INSPECT</text><text x="75" y="75" fill="#d8e8e4" font-size="16">BRAID</text></g>
+    <g transform="translate(725 75)"><rect width="150" height="110" rx="18" fill="#10272c" stroke="#f7c85f"/><text x="75" y="48" fill="#f7c85f" font-size="13">04 EXPORT</text><text x="75" y="75" fill="#d8e8e4" font-size="16">CAPSULE</text></g>
+  </g>
+  <path d="M230 130H725" stroke="#315059" stroke-width="4" stroke-dasharray="7 9"><animate attributeName="stroke-dashoffset" from="0" to="-32" dur="1.4s" repeatCount="indefinite"/></path>
+  <circle r="7" fill="#63f2c0"><animateMotion dur="4.8s" repeatCount="indefinite" path="M230 130H725"/></circle>
+</svg>

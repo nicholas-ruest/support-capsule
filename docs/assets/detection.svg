@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="det-title det-desc">
+  <title id="det-title">Boundary-aware overlapping detection windows</title>
+  <desc id="det-desc">Two overlapping UTF-8-safe windows recover an email that crosses a window boundary and register one stable entity.</desc>
+  <rect width="960" height="260" rx="24" fill="#09161b"/>
+  <text x="70" y="52" fill="#789196" font-family="monospace" font-size="14">… user=alex.morgan@example.com request=retry …</text>
+  <rect x="62" y="75" width="510" height="82" rx="12" fill="#63f2c018" stroke="#63f2c0" stroke-width="2"><animate attributeName="opacity" values=".45;1;.45" dur="3s" repeatCount="indefinite"/></rect>
+  <rect x="390" y="105" width="510" height="82" rx="12" fill="#72b7ff18" stroke="#72b7ff" stroke-width="2"><animate attributeName="opacity" values="1;.45;1" dur="3s" repeatCount="indefinite"/></rect>
+  <path d="M390 70V195" stroke="#ff8c72" stroke-dasharray="5 5"/>
+  <text x="265" y="125" fill="#63f2c0" font-family="monospace" font-size="15">WINDOW A</text>
+  <text x="650" y="155" fill="#72b7ff" font-family="monospace" font-size="15">WINDOW B</text>
+  <g transform="translate(405 206)"><rect width="260" height="35" rx="17" fill="#f7c85f22" stroke="#f7c85f"/><text x="130" y="23" text-anchor="middle" fill="#f7c85f" font-family="monospace" font-size="13">EMAIL_7A91 · ONE IDENTITY</text><animateTransform attributeName="transform" type="translate" values="405 210;405 201;405 210" dur="2.4s" repeatCount="indefinite"/></g>
+</svg>
